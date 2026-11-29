@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **56**
-* Remaining: **119**
+* Solved: **57**
+* Remaining: **118**
 
 ---
 
@@ -83,7 +83,7 @@
 - [x] Search Insert Position
 - [x] First Bad Version
 - [x] Find First and Last Position
-- [ ] Search in Rotated Sorted Array
+- [x] Search in Rotated Sorted Array
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search a 2D Matrix
 - [ ] Koko Eating Bananas
