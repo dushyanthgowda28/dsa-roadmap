@@ -31,3 +31,7 @@ public class FindMinimumInRotatedSortedArray {
         System.out.println("Minimum " + findMin(nums));
     }
 }
+
+
+//Time	O(log n)	Search space is divided by 2 in every iteration
+//Space	O(1)	Only three variables are used
