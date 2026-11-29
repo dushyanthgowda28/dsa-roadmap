@@ -83,8 +83,8 @@
 - [x] Search Insert Position
 - [x] First Bad Version
 - [x] Find First and Last Position
-- [x] Search in Rotated Sorted Array
-- [ ] Find Minimum in Rotated Sorted Array
+- [ ] Search in Rotated Sorted Array
+- [x] Find Minimum in Rotated Sorted Array
 - [ ] Search a 2D Matrix
 - [ ] Koko Eating Bananas
 - [ ] Capacity To Ship Packages Within D Days

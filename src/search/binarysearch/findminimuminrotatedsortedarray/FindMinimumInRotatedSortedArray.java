@@ -1,6 +1,6 @@
-package search.binarysearch.searchinrotatedsortedarray;
+package search.binarysearch.findminimuminrotatedsortedarray;
 
-public class SearchInRotatedSortedArray {
+public class FindMinimumInRotatedSortedArray {
 
     public static int findMin(int[] nums) {
 
