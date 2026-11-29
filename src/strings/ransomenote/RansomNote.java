@@ -35,3 +35,7 @@ public class RansomNote {
         System.out.println("Can construct: " + result);
     }
 }
+
+
+//Time - O(n)
+//Space - O(n);
