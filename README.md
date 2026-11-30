@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **59**
-* Remaining: **116**
+* Solved: **60**
+* Remaining: **115**
 
 ---
 
@@ -86,7 +86,7 @@
 - [x] Search in Rotated Sorted Array
 - [x] Find Minimum in Rotated Sorted Array
 - [x] Search a 2D Matrix
-- [ ] Koko Eating Bananas
+- [x] Koko Eating Bananas
 - [ ] Capacity To Ship Packages Within D Days
 - [ ] Median of Two Sorted Arrays
 
