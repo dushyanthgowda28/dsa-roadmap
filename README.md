@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **63**
-* Remaining: **112**
+* Solved: **64**
+* Remaining: **111**
 
 ---
 
@@ -94,7 +94,7 @@
 
 - [x] Reverse Linked List
 - [x] Merge Two Sorted Lists
-- [ ] Linked List Cycle
+- [x] Linked List Cycle
 - [ ] Linked List Cycle II
 - [ ] Remove Nth Node From End
 - [ ] Middle of Linked List
