@@ -75,3 +75,8 @@ public class MergeTwoSortedLists {
         printList(result);
     }
 }
+
+
+
+//Time Complexity: O(n + m) — every node is visited once.
+//Space Complexity: O(1) — we reuse existing nodes; no new nodes are created for the merged list, apart from the dummy node.
