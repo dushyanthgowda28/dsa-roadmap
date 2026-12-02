@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **64**
-* Remaining: **111**
+* Solved: **65**
+* Remaining: **110**
 
 ---
 
@@ -211,7 +211,7 @@
 # Dynamic Programming (16)
 
 - [x] Climbing Stairs
-- [ ] House Robber
+- [x] House Robber
 - [ ] House Robber II
 - [ ] Coin Change
 - [ ] Maximum Product Subarray
