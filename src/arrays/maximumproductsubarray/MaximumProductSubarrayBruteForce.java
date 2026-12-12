@@ -22,3 +22,6 @@ public class MaximumProductSubarrayBruteForce {
     }
 }
 
+
+//Time - O(n2)
+//Space - O(n)
