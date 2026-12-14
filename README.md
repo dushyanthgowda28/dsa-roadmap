@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **66**
-* Remaining: **109**
+* Solved: **67**
+* Remaining: **108**
 
 ---
 
@@ -213,7 +213,7 @@
 - [x] Climbing Stairs
 - [x] House Robber
 - [ ] House Robber II
-- [ ] Coin Change
+- [x] Coin Change
 - [ ] Maximum Product Subarray
 - [ ] Longest Increasing Subsequence
 - [ ] Longest Common Subsequence
