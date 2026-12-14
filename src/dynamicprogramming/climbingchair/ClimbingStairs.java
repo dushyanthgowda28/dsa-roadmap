@@ -1,4 +1,4 @@
-package dynamicprogramming;
+package dynamicprogramming.climbingchair;
 
 public class ClimbingStairs {
 
