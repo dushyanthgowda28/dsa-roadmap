@@ -34,3 +34,7 @@ public class MaximumProductSubarray {
         System.out.println(maxProduct(nums));
     }
 }
+
+
+//Time	O(n)	Visit every array element once
+//Space	O(1)	Only three variables are maintained

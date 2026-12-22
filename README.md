@@ -5,8 +5,8 @@
 ## Progress
 
 * Total Questions: **175**
-* Solved: **68**
-* Remaining: **107**
+* Solved: **69**
+* Remaining: **106**
 
 ---
 
@@ -215,7 +215,7 @@
 - [ ] House Robber II
 - [x] Coin Change
 - [x] Maximum Product Subarray
-- [ ] Longest Increasing Subsequence
+- [x] Longest Increasing Subsequence
 - [ ] Longest Common Subsequence
 - [ ] Word Break
 - [ ] Partition Equal Subset Sum
