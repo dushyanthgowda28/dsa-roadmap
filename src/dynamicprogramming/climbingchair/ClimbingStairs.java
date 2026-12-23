@@ -20,11 +20,11 @@ public class ClimbingStairs {
 
     public static void main(String[] args) {
 
-        int n = 4;
+        int n = 8;
         System.out.println("climbing stairs - " + climbStairs(n)); // 5
     }
 }
 
 
 //Time - O(n)
-//Space - O(n)
+//Space - O(1)
