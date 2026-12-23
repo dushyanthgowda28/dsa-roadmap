@@ -24,3 +24,7 @@ public class ClimbingStairs {
         System.out.println("climbing stairs - " + climbStairs(n)); // 5
     }
 }
+
+
+//Time - O(n)
+//Space - O(n)
